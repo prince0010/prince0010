@@ -38,9 +38,6 @@ Event-Based Architecture
   <a target = "_blank" href ="https://www.instagram.com/pandaaa4021/" >
   <img src="https://img.shields.io/badge/Instagram-d62976?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Badge"/>
    </a>
-  <a target = "_blank " href ="http://www.m.me/Kijirooo01/" > 
-  <img src="https://img.shields.io/badge/Messenger-blue?style=for-the-badge&logo=messenger&logoColor=white" alt="Messenger Badge"/>
-  </a>  
 </div>
 <div align = "center">
 <img src="https://komarev.com/ghpvc/?username=prince0010&style=flat-square&color=blue" alt=""/>
